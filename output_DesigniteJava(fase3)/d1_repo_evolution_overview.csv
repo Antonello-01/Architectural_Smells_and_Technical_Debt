@@ -1,0 +1,11 @@
+repo_key,display_name,num_releases,first_tag,last_tag,smells_first_release,smells_last_release,net_smell_change,avg_smell_density,final_smell_density,total_new,total_persistent,total_resolved
+commons-cli,Apache Commons CLI,10,cli-1.2,rel/commons-cli-1.8.0,2,2,0,1.0,1.0,2,18,0
+commons-codec,Apache Commons Codec,10,rel/commons-codec-1.17.0,rel/commons-codec-1.23.0,6,5,-1,0.8428,0.7143,6,53,1
+commons-compress,Apache Commons Compress,10,rel/1.22,rel/commons-compress-1.28.0,63,70,7,1.6345,1.8919,89,527,19
+commons-io,Apache Commons IO,10,rel/commons-io-2.15.0,rel/commons-io-2.22.0,23,27,4,1.3722,1.5,30,217,3
+commons-lang,Apache Commons Lang,10,rel/commons-lang-3.13.0,rel/commons-lang-3.22.0,33,37,4,1.6195,1.6087,40,305,3
+graphhopper,GraphHopper,10,5.0,11.1,174,217,43,3.3561,3.678,265,1690,48
+gson,Google Gson,10,gson-parent-2.4,gson-parent-2.15.0,33,49,16,1.8292,2.0417,54,366,5
+jsoup,jsoup,10,jsoup-1.18.3,jsoup-1.24.1,55,69,14,5.6164,6.2727,78,507,9
+junit4,JUnit 4,10,r4.8,r4.13.2,80,119,39,1.6055,1.9194,141,813,22
+thumbnailator,Thumbnailator,10,0.4.1,0.4.21,13,20,7,1.2006,1.5385,23,132,3

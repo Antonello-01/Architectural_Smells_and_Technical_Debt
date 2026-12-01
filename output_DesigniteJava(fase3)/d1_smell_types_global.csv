@@ -1,0 +1,9 @@
+smell_type,active_occurrences_all_snapshots
+Scattered Functionality,2011
+Cyclic Dependency,1035
+Feature Concentration,980
+Unstable Dependency,739
+God Component,539
+Dense Structure,52
+Hub-like Dependency,0
+Ambiguous Interface,0
