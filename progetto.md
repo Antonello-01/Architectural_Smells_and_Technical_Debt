@@ -37,3 +37,11 @@ Clone: git clone [https://github.com/apache/commons-compress.git](https://github
 10. jhy/jsoup (parsing HTML, estrazione dati DOM e web scraping in Java)
 Pagina: https://github.com/jhy/jsoup
 Clone: git clone [https://github.com/jhy/jsoup.git](https://github.com/jhy/jsoup.git)
+
+11. apache/commons-text (manipolazione testo, escape e similarità stringhe)
+Pagina: https://github.com/apache/commons-text
+Clone: git clone https://github.com/apache/commons-text.git
+
+12. apache/commons-csv (lettura e scrittura di file CSV)
+Pagina: https://github.com/apache/commons-csv
+Clone: git clone https://github.com/apache/commons-csv.git
