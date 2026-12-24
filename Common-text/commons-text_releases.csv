@@ -1,0 +1,11 @@
+project,tag,commit_hash,commit_date,jdk,note,ordine
+commons-text,commons-text-1.7,3866d2626dc3767b003c7cfe163a388b10c80957,2019-06-30T10:08:19-04:00,,auto-selected (last releases),1
+commons-text,commons-text-1.8,b63df8d66e8306b2608c16be3661248348e78a2f,2019-08-30T15:53:25-04:00,,auto-selected (last releases),2
+commons-text,rel/commons-text-1.9,cb85bed468e99d34b88d0c81fe20eb3b1615660e,2020-07-21T16:25:03-04:00,,auto-selected (last releases),3
+commons-text,rel/commons-text-1.10.0,9397c1cdce7e78ffb3f53267d47c857d54c45d1c,2022-09-24T10:44:15-04:00,,auto-selected (last releases),4
+commons-text,rel/commons-text-1.11.0,d5e8a73e7b9e06f71a5c66576b428e6c34b3c684,2023-10-27T11:06:11-04:00,,auto-selected (last releases),5
+commons-text,rel/commons-text-1.12.0,2c2d0818b0540c59f055f5174db51d0574af46da,2024-04-13T13:31:55+00:00,,auto-selected (last releases),6
+commons-text,rel/commons-text-1.13.0,9430a2848a2593ee3bce32750305c28c549cabf8,2024-12-10T11:59:58+00:00,,auto-selected (last releases),7
+commons-text,rel/commons-text-1.13.1,a70c34e028ab279bb89565606e1ab09011a41bc2,2025-04-07T19:41:34+00:00,,auto-selected (last releases),8
+commons-text,rel/commons-text-1.14.0,0a343ae4eec94a028d875d8c2200e7f5620d152c,2025-07-20T13:32:33-04:00,,auto-selected (last releases),9
+commons-text,rel/commons-text-1.15.0,04e937470d3679cc163df85d82d5b6d2e3e71128,2025-12-04T15:55:50+00:00,,auto-selected (last releases),10

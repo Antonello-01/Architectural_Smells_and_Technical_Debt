@@ -1,0 +1,10 @@
+project,from_tag,to_tag,from_date,to_date,jdk_to_tag,commits,distinct_authors,files_touched,java_files_touched,lines_added,lines_deleted,code_churn
+commons-text,commons-text-1.7,commons-text-1.8,2019-06-30T10:08:19-04:00,2019-08-30T15:53:25-04:00,,55,5,181,113,3605,4145,7750
+commons-text,commons-text-1.8,rel/commons-text-1.9,2019-08-30T15:53:25-04:00,2020-07-21T16:25:03-04:00,,294,10,674,566,20797,17990,38787
+commons-text,rel/commons-text-1.9,rel/commons-text-1.10.0,2020-07-21T16:25:03-04:00,2022-09-24T10:44:15-04:00,,534,22,1007,504,16328,12907,29235
+commons-text,rel/commons-text-1.10.0,rel/commons-text-1.11.0,2022-09-24T10:44:15-04:00,2023-10-27T11:06:11-04:00,,232,12,411,125,2715,1521,4236
+commons-text,rel/commons-text-1.11.0,rel/commons-text-1.12.0,2023-10-27T11:06:11-04:00,2024-04-13T13:31:55+00:00,,145,4,249,110,1976,1283,3259
+commons-text,rel/commons-text-1.12.0,rel/commons-text-1.13.0,2024-04-13T13:31:55+00:00,2024-12-10T11:59:58+00:00,,247,6,445,184,5575,4748,10323
+commons-text,rel/commons-text-1.13.0,rel/commons-text-1.13.1,2024-12-10T11:59:58+00:00,2025-04-07T19:41:34+00:00,,69,5,115,31,475,225,700
+commons-text,rel/commons-text-1.13.1,rel/commons-text-1.14.0,2025-04-07T19:41:34+00:00,2025-07-20T13:32:33-04:00,,102,4,588,481,2569,2508,5077
+commons-text,rel/commons-text-1.14.0,rel/commons-text-1.15.0,2025-07-20T13:32:33-04:00,2025-12-04T15:55:50+00:00,,158,8,346,178,5015,3780,8795
