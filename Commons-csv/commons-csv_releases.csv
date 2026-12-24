@@ -1,0 +1,11 @@
+project,tag,commit_hash,commit_date,jdk,note,ordine
+commons-csv,rel/commons-csv-1.6,2596fdeebcab53fe459c481990bf1dec838128a5,2018-09-19T13:45:44+02:00,,auto-selected (last releases),1
+commons-csv,rel/commons-csv-1.7,a227a1e2fb61ff5f192cfd8099e7e6f4848d7d43,2019-06-01T20:09:24-04:00,,auto-selected (last releases),2
+commons-csv,rel/commons-csv-1.8,660f7c9f853092ec8abf5d6c81d260e3c80c2194,2020-02-01T20:04:04-05:00,,auto-selected (last releases),3
+commons-csv,rel/commons-csv-1.9.0,8e25a2b30cae841101540c26ff21b79c51ad3eff,2021-07-24T11:37:51-04:00,,auto-selected (last releases),4
+commons-csv,rel/commons-csv-1.10.0,5b99c860986a87f9da664bf47a3a7c0026673123,2023-01-28T12:44:29-05:00,,auto-selected (last releases),5
+commons-csv,rel/commons-csv-1.11.0,74e12741b24e724bb2e60109daa0c834fd75a68a,2024-04-28T22:07:10+00:00,,auto-selected (last releases),6
+commons-csv,rel/commons-csv-1.12.0,67f0d6b30465d817a341b2e9cd31660a646e980c,2024-09-21T02:00:29+00:00,,auto-selected (last releases),7
+commons-csv,rel/commons-csv-1.13.0,f2f1cffe53cde4b36623403bdc27855cec01fac2,2025-01-08T13:50:17+00:00,,auto-selected (last releases),8
+commons-csv,rel/commons-csv-1.14.0,969d42a1e12942d52727b6d2d4f330303755e85d,2025-03-15T15:53:40+00:00,,auto-selected (last releases),9
+commons-csv,rel/commons-csv-1.14.1,e14ef86d34211f9d1b9b6040c5f6dbafc93ba907,2025-07-29T08:39:37-04:00,,auto-selected (last releases),10

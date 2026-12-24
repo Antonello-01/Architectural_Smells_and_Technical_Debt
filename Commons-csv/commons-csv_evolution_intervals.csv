@@ -1,0 +1,10 @@
+project,from_tag,to_tag,from_date,to_date,jdk_to_tag,commits,distinct_authors,files_touched,java_files_touched,lines_added,lines_deleted,code_churn
+commons-csv,rel/commons-csv-1.6,rel/commons-csv-1.7,2018-09-19T13:45:44+02:00,2019-06-01T20:09:24-04:00,,69,6,118,65,2493,1810,4303
+commons-csv,rel/commons-csv-1.7,rel/commons-csv-1.8,2019-06-01T20:09:24-04:00,2020-02-01T20:04:04-05:00,,86,10,169,95,2435,1691,4126
+commons-csv,rel/commons-csv-1.8,rel/commons-csv-1.9.0,2020-02-01T20:04:04-05:00,2021-07-24T11:37:51-04:00,,256,15,475,243,11229,8760,19989
+commons-csv,rel/commons-csv-1.9.0,rel/commons-csv-1.10.0,2021-07-24T11:37:51-04:00,2023-01-28T12:44:29-05:00,,378,14,505,146,13127,11364,24491
+commons-csv,rel/commons-csv-1.10.0,rel/commons-csv-1.11.0,2023-01-28T12:44:29-05:00,2024-04-28T22:07:10+00:00,,376,12,449,141,5952,5707,11659
+commons-csv,rel/commons-csv-1.11.0,rel/commons-csv-1.12.0,2024-04-28T22:07:10+00:00,2024-09-21T02:00:29+00:00,,183,5,214,89,1417,1169,2586
+commons-csv,rel/commons-csv-1.12.0,rel/commons-csv-1.13.0,2024-09-21T02:00:29+00:00,2025-01-08T13:50:17+00:00,,145,5,304,181,2991,2113,5104
+commons-csv,rel/commons-csv-1.13.0,rel/commons-csv-1.14.0,2025-01-08T13:50:17+00:00,2025-03-15T15:53:40+00:00,,105,6,169,77,8801,8310,17111
+commons-csv,rel/commons-csv-1.14.0,rel/commons-csv-1.14.1,2025-03-15T15:53:40+00:00,2025-07-29T08:39:37-04:00,,95,4,202,104,1384,900,2284
