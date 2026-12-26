@@ -1,7 +1,7 @@
 Smell,NEW,PERSISTENT,RESOLVED,active_cumulative,total_lifecycle_events
 Scattered Functionality,281,1730,30,2011,2041
-Cyclic Dependency,142,893,31,1035,1066
-Feature Concentration,132,848,26,980,1006
-Unstable Dependency,100,639,20,739,759
-God Component,66,473,5,539,544
+Cyclic Dependency,144,911,31,1055,1086
+Feature Concentration,135,866,27,1001,1028
+Unstable Dependency,102,657,20,759,779
+God Component,71,509,5,580,585
 Dense Structure,7,45,1,52,53
