@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# macOS resource files
+.AppleDouble
+.LSOverride
